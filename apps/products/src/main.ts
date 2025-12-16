@@ -1,7 +1,7 @@
+import { join } from 'node:path';
 import { Logger } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import { MicroserviceOptions, Transport } from '@nestjs/microservices';
-import { join } from 'node:path';
 
 import { AppModule } from './app/app.module';
 import { PRODUCT_PACKAGE_NAME } from '@nest-microservice-series-nx-grpc/types';
