@@ -2,7 +2,19 @@
   "name": "@nest-microservice-series-nx-grpc/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "generate-proto-types": "npx protoc --ts_proto_out=./libs/types/src/lib/proto ./proto/*.proto --ts_proto_opt=nestJs=true"
+  },
+  "nx": {
+    "targets": {
+      "generate-proto-types": {
+        "cache": true,
+        "inputs": [
+          "{workspaceRoot}/proto/*.proto"
+        ]
+      }
+    }
+  },
   "private": true,
   "dependencies": {
     "@grpc/grpc-js": "^1.14.3",

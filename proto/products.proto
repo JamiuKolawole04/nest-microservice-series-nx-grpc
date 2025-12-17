@@ -14,5 +14,6 @@ message ProductResponse {
   int32 id = 1;
   string name = 2;
   int32 price = 3;
+  bool inStock = 4;
 
 }
